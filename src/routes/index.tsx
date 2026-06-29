@@ -317,7 +317,7 @@ function Hero() {
 
               <div>
                 <p className="font-display text-3xl font-bold text-leaf">
-                  10+
+                  15+
                 </p>
                 <p className="text-sm text-muted-foreground">
                   Years Experience
@@ -335,7 +335,7 @@ function Hero() {
 
               <div>
                 <p className="font-display text-3xl font-bold text-leaf">
-                  4.9★
+                  5.0★
                 </p>
                 <p className="text-sm text-muted-foreground">
                   Patient Rating
