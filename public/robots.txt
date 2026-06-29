@@ -1,0 +1,51 @@
+# ================================================
+# robots.txt — Shree Vishwa Arihant Ayurved & Panchkarma Centre
+# Replace yourdomain.com with your real domain.
+# ================================================
+
+# Allow all well-behaved crawlers full access
+User-agent: *
+Allow: /
+
+# Block crawlers from any utility or non-content paths
+# Uncomment lines below if these routes exist in your app:
+# Disallow: /thank-you
+# Disallow: /booking-confirmation
+# Disallow: /admin
+# Disallow: /api/
+
+# Sitemap location — tells Google exactly where to find it
+Sitemap: https://yourdomain.com/sitemap.xml
+
+# ================================================
+# Google-specific directives
+# ================================================
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 2
+
+# Allow Google Image bot (important for clinic images)
+User-agent: Googlebot-Image
+Allow: /
+
+# ================================================
+# Bing / Microsoft
+# ================================================
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 2
+
+# ================================================
+# Block known bad bots that waste crawl budget
+# ================================================
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
